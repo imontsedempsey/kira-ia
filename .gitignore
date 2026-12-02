@@ -1,0 +1,16 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+data/kira_db/
+data/cache_pokeapi/
+.pytest_cache/
+node_modules/
+.vscode/
+.idea/
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
+Thumbs.db
