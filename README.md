@@ -381,7 +381,7 @@ python -m backend.evaluacion.costos --desde-evaluacion     # tokens medidos en l
 python -m backend.evaluacion.costos --desde-bd             # tokens reales de las consultas
 ```
 
-Calcula, para 1.000 usuarios × 10 consultas al día (como el ejemplo del profe), el costo de
+Calcula, para 1.000 usuarios × 10 consultas al día, el costo de
 tokens de entrada y salida de Gemini, lo que costarían los embeddings si fueran por API (en
 Kira son locales y gratis) y la infraestructura del servidor.
 
